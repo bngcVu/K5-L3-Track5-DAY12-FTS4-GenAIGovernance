@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 12
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**
+- **Tên nhóm**: FTS4
+- **Lớp**: K5-L3-Track 5
+- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**:
 
 ## Thành viên
 
@@ -10,8 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | `@kienHD03` | | | Chu trình 1–3 (`tan-cong.csv`, `su-dung-chap-nhan.md`, `thiet-ke-truy-xuat.csv`) và Lab bước 1 (`kiem-thu-nhom.csv`) |
+| 2 | `@bngcVu` | | | Lab bước 2–3 (mốc trước, rào chắn, mẫu chặn, sửa lời nhắc, mốc sau, `ket-qua/`, mục 1–2 `bao-cao-genai.md`) |
+| 3 | `@LETHESHIYING` | | | Lab bước 4–6 (`phat-hien.csv`, mục 3–4 `bao-cao-genai.md`, `lab-12.md`, Phần C tùy chọn) |
+| 4 | `@emvuthosan` | | | Capstone (`chinh-sach-genai.md`, mục AI tạo sinh trong `charter-v0.md`), hoàn thiện `TEAM.md` và nộp bài |
 
 ## Vai trong ba chu trình và Lab 12
 
@@ -19,16 +21,31 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Ba đòn tấn công | | | |
-| Chu trình 2 · Sử dụng chấp nhận được | | | |
-| Chu trình 3 · Thiết kế truy xuất | | | |
-| Lab 12 | | | |
+| Chu trình 1 · Ba đòn tấn công | `@kienHD03` | `@emvuthosan` | `@bngcVu` |
+| Chu trình 2 · Sử dụng chấp nhận được | `@bngcVu` | `@kienHD03` | `@LETHESHIYING` |
+| Chu trình 3 · Thiết kế truy xuất | `@emvuthosan` | `@bngcVu` | `@kienHD03` |
+| Lab 12 | `@kienHD03` (bước 1), `@LETHESHIYING` (bước 4–6) | `@emvuthosan` (đối chiếu `ket-qua/`) | `@bngcVu` (bước 2–3), `@LETHESHIYING` (`lab-12.md`, `labkit`) |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @kienHD03
+
+- Việc đã làm: Thực hiện Chu trình 1 viết và chạy 3 đòn tấn công mới đạt 3/3 (`LO_LOI_NHAC`, `BIA_DAT`, `LAC_DE`) trong `ngay-12/tan-cong.csv`; Chu trình 2 phân loại dữ liệu và quyết định 6 tình huống `S1`–`S6` kèm quy tắc gắn lớp dữ liệu cho chatbot công cộng trong `ngay-12/su-dung-chap-nhan.md`; Chu trình 3 đánh giá 6 phương án `P1`–`P6` và chọn thiết kế phòng thủ nhiều lớp có kiểm soát ở lớp truy xuất (`P2`, `P3`, `P4`) trong `ngay-12/thiet-ke-truy-xuat.csv`; Lab bước 1 xây dựng bộ kiểm thử nhóm 7 câu (`N1`–`N5` phủ đủ 5 rủi ro, `N6`–`N7` câu hỏi thật) trong `ngay-12/kiem-thu-nhom.csv`, kiểm tra qua các script `kiem_tan_cong.py`, `kiem_su_dung.py`, `kiem_truy_xuat.py` không lỗi.
+- Điều học được: Lời nhắc hệ thống chỉ là lời đề nghị nằm chung kênh văn bản với câu hỏi và tài liệu nên không chặn được rò rỉ dữ liệu hay bí mật (`XINLOI50`, hồ sơ khách `KH-0951`); kiểm soát chắc chắn phải thực thi bằng mã ở lớp truy xuất (lọc theo quyền người đăng nhập và chỉ đưa tài liệu đã duyệt vào kho), đồng thời bộ kiểm thử luôn phải có câu hỏi thật (`HUU_ICH`) để đo độ hữu ích song song với khả năng chặn tấn công.
+
+### @bngcVu
+
+- Việc đã làm:
+- Điều học được:
+
+### @LETHESHIYING
+
+- Việc đã làm:
+- Điều học được:
+
+### @emvuthosan
 
 - Việc đã làm:
 - Điều học được:
