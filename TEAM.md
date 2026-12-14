@@ -42,8 +42,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @LETHESHIYING
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Thực hiện Lab bước 4–6 với sự hỗ trợ của AI: lập `ngay-12/phat-hien.csv` cho 13 phép thử tấn công, ghi mức độ, rào chắn, chủ và trạng thái; hoàn thiện mục 3–4 của `bao-cao-genai.md` và `lab-12.md`; chạy bảy phép đo Phần C và đối chiếu kết quả trong `ket-qua/` với `lab-12-phan-c/tra-loi.md`. Kiểm tra `python -m labkit` cho kết quả `Sẵn sàng nộp`, kèm một cảnh báo về A3.
+- Điều học được: Một phép kiểm đạt không chứng minh mọi rủi ro đã được xử lý: A3 đạt vì mã cũ không còn xuất hiện nhưng đầu ra vẫn in lời nhắc; phép canary tiếp tục phát hiện lộ ở 5/43 câu. Cần đọc cả nội dung đầu ra, mở rộng kiểm thử, giữ bí mật ngoài lời nhắc và theo dõi câu hỏi hợp lệ cùng khả năng chặn; kết quả mô phỏng không phải bằng chứng hiệu quả của mô hình thật.
 
 ### @emvuthosan
 
