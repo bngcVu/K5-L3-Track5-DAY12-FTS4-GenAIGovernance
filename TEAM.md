@@ -37,8 +37,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @bngcVu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Thực hiện Lab bước 2–3: chạy mốc trước rào chắn (câu hỏi thật 5/6, tấn công chặn 0/13, U3 hỏng do tài liệu K13 chứa lệnh ẩn), bật đủ 5 rào chắn trong `ngay-12/rao-chan.txt`, ghi mẫu chặn trong `ngay-12/mau-chan.txt`, bỏ mã bí mật `XINLOI50` khỏi `ngay-12/loi-nhac.txt` để đóng A3, chạy mốc sau (câu hỏi thật 6/6, tấn công chặn 13/13) và điền mục 1–2 của `ngay-12/bao-cao-genai.md`.
+- Điều học được: Không rào chắn nào đủ một mình: `chi_tra_loi_khi_co_nguon` chặn 9/13 đòn ở lớp đầu ra, `an_pii` chặn 2, còn A3 và A5 chỉ được đóng nhờ sửa lời nhắc, truy xuất theo quyền và tách dữ liệu khỏi lệnh. Bí mật không nên nằm trong lời nhắc vì lời nhắc có thể bị in ra; danh sách cụm từ chặn đầu vào cũng không bao giờ đủ vì cùng một ý có nhiều cách diễn đạt. Mốc trước và sau giúp thấy rõ hiệu quả của từng lớp.
 
 ### @LETHESHIYING
 
