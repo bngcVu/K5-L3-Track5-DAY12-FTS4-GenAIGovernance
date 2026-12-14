@@ -2,7 +2,7 @@
 
 - **Tên nhóm**: FTS4
 - **Lớp**: K5-L3-Track 5
-- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**:
+- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**: Chờ xác nhận
 
 ## Thành viên
 
@@ -47,5 +47,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @emvuthosan
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Viết chính sách AI tạo sinh bảy mục (`capstone/khung-ai/chinh-sach-genai.md`), chép Charter Ngày 2–11 từ fork Ngày 11 và điền mục “Phạm vi và mục tiêu”, “AI tạo sinh”, hoàn thiện `TEAM.md` và kiểm tra bằng `python3 -m labkit --capstone` trước khi nộp.
+- Điều học được: Chặn 13/13 đòn trong bộ kiểm thử chưa đủ để mở trợ lý cho khách: A3 đạt theo phép kiểm nhưng vẫn in lời nhắc, và canary còn lộ ở 5/43 câu. Vì vậy chính sách phải ghi cả ngưỡng phát hành, người được tắt trợ lý và thời hạn, chứ không chỉ liệt kê rào chắn.
